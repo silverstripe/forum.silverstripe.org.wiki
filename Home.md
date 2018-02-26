@@ -1,0 +1,31 @@
+# Overview
+
+# Maintainers and Contributors
+
+ * [@adrexia](https://github.com/adrexia)
+ * [@brettt89](https://github.com/brettt89/)
+ * [@Firesphere](https://github.com/Firesphere)
+ * [@chillu](https://github.com/chillu/)
+
+# Hosting
+
+The service is hosted on digitalocean.com, on a plan paid for by SilverStripe Ltd.
+It is community supported (not supported by the SilverStripe Ltd. operations team).
+
+# Operations
+
+All maintainers have key-based SSH access.
+
+# Monitoring
+
+Monitoring is implemented via https://uptimerobot.com, checking every 5 minutes and alerting via email on failure.
+@chillu holds the account, all maintainers are added via email.
+
+# Backups
+
+Application-level backups are performed nightly via Discourse.
+Container-level backups are performed weekly via DigitalOcean (stored offsite).
+
+# Discourse Setup
+
+TODO
