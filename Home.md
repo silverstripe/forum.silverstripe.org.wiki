@@ -21,6 +21,14 @@ All maintainers have key-based SSH access.
 Monitoring is implemented via https://uptimerobot.com, checking every 5 minutes and alerting via email on failure.
 @chillu holds the account, all maintainers are added via email.
 
+# DNS
+
+Through SilverStripe Ltd. AWS account (Route53). @chillu and @brettt89 have access.
+
+# Mail
+
+@adrexia is maintaining a free Mailgun account, with domain keys configured via AWS Route53.
+
 # Backups
 
 Application-level backups are performed nightly via Discourse.
