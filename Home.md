@@ -25,6 +25,10 @@ Monitoring is implemented via https://uptimerobot.com, checking every 5 minutes 
 
 Through SilverStripe Ltd. AWS account (Route53). @chillu and @brettt89 have access.
 
+## Social Logins
+
+Set up by @adrexia.
+
 ## SSL
 
 SSL is set up via Let's Encrypt ([instructions](https://meta.discourse.org/t/setting-up-lets-encrypt/40709/1)).
