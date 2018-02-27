@@ -25,6 +25,11 @@ Monitoring is implemented via https://uptimerobot.com, checking every 5 minutes 
 
 Through SilverStripe Ltd. AWS account (Route53). @chillu and @brettt89 have access.
 
+## SSL
+
+SSL is set up via Let's Encrypt ([instructions](https://meta.discourse.org/t/setting-up-lets-encrypt/40709/1)).
+The Let's Encrypt email is set to a SilverStripe-maintained group email address at community-forum-maintainers@silverstripe.com.
+
 # Mail
 
 @adrexia is maintaining a free Mailgun account, with domain keys configured via AWS Route53.
