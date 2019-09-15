@@ -43,6 +43,17 @@ The Let's Encrypt email is set to a SilverStripe-maintained group email address 
 Application-level backups are performed nightly via Discourse.
 Container-level backups are performed weekly via DigitalOcean (stored offsite).
 
+# Host Maintenance
+
+Discourse runs in a Docker container on a host (see https://github.com/discourse/discourse_docker).
+
+ * The Ubuntu host is running automatic updates in Ubuntu via `dpkg-reconfigure -plow unattended-upgrades` (see [instructions](https://github.com/discourse/discourse/blob/master/docs/INSTALL-cloud.md#post-install-maintenance))
+ * Installed fail2ban via `apt-get install fail2ban`
+
+# Container Maintenance
+
+ * Either via `/admin/upgrade` (web-based), or failing that, via `./launcher rebuild app` on the host (see https://github.com/discourse/discourse_docker)
+
 # Discourse Setup
 
 TODO
